@@ -9,7 +9,7 @@ Bienvenido a mi portafolio técnico. Aquí documento mis proyectos prácticos, a
 ## Certificado de Ciberseguridad de Google
 
 1. **Gestión de Riesgos:** [Auditoría de Seguridad Interna](./gestion-riesgos-auditoria.md)
-2. **Redes y Seguridad:** [Análisis de Comunicación en la Capa de Red](./analisis-comunicacion-red.md)
+2. **Redes y Seguridad:** [Análisis de Comunicación en la Capa de Red](./analisis-comunicacion-red)
 3. **Hardening y Respuesta a Incidentes:** [Reporte de Incidente Web y SO](./reporte-incidente-web-so.md)
 4. **Seguridad de Redes y Endurecimiento:** [Evaluación de Riesgos de Seguridad: Endurecimiento de Red](./evaluacion-riesgos-red.md)
 
