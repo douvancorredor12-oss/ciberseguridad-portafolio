@@ -1,9 +1,9 @@
-# 🛡️ Cybersecurity Incident Report: Network Interruption Analysis
+# Cybersecurity Incident Report: Network Interruption Analysis
 **Módulo 3:** Conectar y proteger: Redes y seguridad *(Google Cybersecurity Certificate)*
 
 ---
 
-## 📋 Section 1: Identify the type of attack that may have caused this network interruption
+## Section 1: Identify the type of attack that may have caused this network interruption
 
 * **One potential explanation for the website's connection timeout error message is:**  
   El servidor web está experimentando una saturación de recursos y agotamiento de su tabla de conexiones debido a un flujo masivo de solicitudes incompletas, lo que impide responder a los usuarios legítimos (*Connection Timeout*).
@@ -16,7 +16,7 @@
 
 ---
 
-## ⚙️ Section 2: Explain how the attack is causing the website to malfunction
+## Section 2: Explain how the attack is causing the website to malfunction
 
 ### TCP Three-Way Handshake Process
 When website visitors try to establish a connection with the web server, a three-way handshake occurs using the TCP protocol:
