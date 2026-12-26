@@ -1,5 +1,5 @@
 Mi propósito es construir una carrera en el sector tecnológico, específicamente en la protección de infraestructuras, redes y datos, aportando una visión integral que combina la técnica con el rigor del análisis de evidencia y el cumplimiento normativo.
-<div align="center">
+ 
 Formación y Trayectoria
 Técnico Laboral en Desarrollo de Aplicaciones Web (2023):** Egresado del bootcamp del Ministerio de las TIC y la Universidad Autónoma de Bucaramanga (UNAB). Adquirí bases en lenguajes como Python, Java y JavaScript, además de gestión de bases de datos (XAMPP) y principios de seguridad en aplicaciones.
 Ciberseguridad 360 (MinTIC y ColCERT): Programa de 3 meses centrado en fundamentos de redes, sistemas operativos y medidas de seguridad para entornos empresariales, remotos y domésticos.
