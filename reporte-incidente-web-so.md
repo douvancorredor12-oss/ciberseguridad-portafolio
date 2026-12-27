@@ -12,7 +12,7 @@
 
 ---
 
-## 🔍 Section 2: Document the incident
+##  Section 2: Document the incident
 
 ### 1. Contexto e Impacto Inicial
 Varios clientes reportaron al servicio de asistencia de `yummyrecipesforme.com` que, al visitar la página, el sitio les solicitó descargar y ejecutar un archivo para acceder a recetas gratuitas (disfrazado como actualización de navegador). Tras ejecutarlo, sus equipos comenzaron a funcionar con lentitud. Paralelamente, el propietario del sitio descubrió que había perdido el acceso a su cuenta administrativa.
