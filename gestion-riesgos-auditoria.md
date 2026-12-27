@@ -58,8 +58,6 @@ Type an X in the “yes” or “no” column to answer the question: Does Botiu
 
 ### Recommendations|Recomendaciones 
 
-> *In this section, provide recommendations, related to controls and/or compliance needs, that your IT manager could communicate to stakeholders to reduce risks to assets and improve Botium Toys’ security posture.*
-
 Se deben implementar múltiples controles para mejorar la postura de seguridad de Botium Toys y garantizar mejor la confidencialidad de la información confidencial, entre ellos: el principio de mínimo privilegio (*Least Privilege*), planes de recuperación ante desastres, políticas de contraseñas, segregación de funciones, un sistema de detección de intrusiones (IDS), gestión continua de sistemas heredados (*legacy*), cifrado y un sistema de gestión de contraseñas.
 
 Para abordar las brechas en el cumplimiento normativo, Botium Toys necesita implementar controles como el principio de mínimo privilegio, la segregación de funciones y el cifrado. La empresa también necesita clasificar adecuadamente sus activos para identificar controles adicionales que deban implementarse con el fin de mejorar su postura de seguridad y proteger mejor la información confidencial.
