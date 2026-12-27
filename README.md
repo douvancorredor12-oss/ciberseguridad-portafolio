@@ -12,6 +12,7 @@ Bienvenido a mi portafolio técnico. Aquí documento mis proyectos prácticos, a
 2. **Redes y Seguridad:** [Análisis de Comunicación en la Capa de Red](./analisis-comunicacion-red.md)
 3. **Hardening y Respuesta a Incidentes:** [Reporte de Incidente Web y SO](./reporte-incidente-web-so.md)
 4. **Seguridad de Redes y Endurecimiento:** [Evaluación de Riesgos de Seguridad: Endurecimiento de Red](./evaluacion-riesgos-red.md)
+5. Detección y Respuesta a Incidentes: [Reporte de Incidente DoS (Marco NIST CSF)](./reporte-incidente-dos-nist.md)
 
 ## Write-ups de CTF (ColCERT)
 
