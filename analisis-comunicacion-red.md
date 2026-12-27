@@ -1,4 +1,4 @@
-# Cybersecurity Incident Report: Network Interruption Analysis
+# Informe de incidente de ciberseguridad: Análisis de la interrupción de la red
 **Módulo 3:** Conectar y proteger: Redes y seguridad *(Google Cybersecurity Certificate)*
 
 ---
