@@ -37,8 +37,11 @@ When website visitors try to establish a connection with the web server, a three
 
 ---
 
-## 🛡️ Recommended Mitigations *(Bonus Técnico)*
+##  Recommended Mitigations *(Bonus Técnico)*
 Para mitigar este tipo de incidentes en la infraestructura de red, se recomienda:
 1. **Implementar *SYN Cookies*:** Permitir que el servidor no asigne recursos de memoria hasta recibir el `ACK` final.
 2. **Configurar reglas de Firewall / IPS:** Bloquear o limitar la tasa de peticiones (*Rate Limiting*) provenientes de la IP sospechosa (`203.0.113.0`).
 3. **Reducir el tiempo de espera (*SYN Timeout*):** Liberar más rápido las conexiones semiabiertas.
+
+---
+[← Volver al Portafolio](./README.md)
