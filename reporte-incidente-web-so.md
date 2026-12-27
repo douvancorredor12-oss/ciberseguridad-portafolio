@@ -1,4 +1,4 @@
-#  Security Incident Report: OS Hardening & Web Compromise
+#  Informe de incidente de seguridad: endurecimiento del sistema operativo y compromiso web
 **Módulo 3:** Conectar y proteger: Redes y seguridad *(Google Cybersecurity Certificate)*  
 **Actividad:** Aplicar técnicas de endurecimiento del sistema operativo (*Apply OS hardening techniques*)
 
