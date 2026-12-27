@@ -48,3 +48,6 @@ Habilitar MFA obligatorio en todos los puntos de acceso crítico, servidores, ap
 ## 4. Conclusión
 
 La implementación conjunta de estas tres medidas transforma una arquitectura de red reactiva y expuesta en un entorno con **defensa en profundidad**. Al asegurar el perímetro (firewall), reforzar el control de acceso (MFA) y eliminar fallos humanos y de configuración básica (gestión de credenciales), la organización reduce significativamente su superficie de ataque y protege la integridad de los datos de sus usuarios.
+
+---
+[← Volver al Portafolio](./README.md)
