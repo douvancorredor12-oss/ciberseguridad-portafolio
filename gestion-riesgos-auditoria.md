@@ -1,4 +1,4 @@
- # Controls and compliance checklist exemplar
+ # Lista de verificación de controles y cumplimiento
 
 Type an X in the “yes” or “no” column to answer the question: Does Botium Toys currently have this control in place?
 
