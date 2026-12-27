@@ -12,3 +12,6 @@ Habilidades e Idiomas
 Técnicas: Fundamentos de redes (LAN/WAN), desarrollo web básico (Python, JavaScript), sistemas operativos (Windows y Linux).
 Análisis y Cumplimiento: Criminalística, cadena de custodia y evaluación de evidencia.
 Idiomas:  Español (nativo) | Inglés: Lectura B2, escritura y escucha A2/B1.
+
+---
+[← Volver al Portafolio](./README.md)
