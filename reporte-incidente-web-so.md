@@ -35,3 +35,6 @@ Para mitigar esta vulnerabilidad y endurecer la seguridad del sistema (*OS & Acc
 2. **Prohibir contraseñas predeterminadas y reutilizadas:** Configurar políticas de contraseñas que obliguen a cambiar las claves de fábrica inmediatamente y bloqueen el historial de contraseñas anteriores.
 3. **Rotación periódica de credenciales:** Establecer actualizaciones obligatorias de contraseñas con mayor frecuencia para reducir la ventana de exposición ante posibles filtraciones.
 4. **Limitación de intentos de inicio de sesión (*Account Lockout / Rate Limiting*):** Bloquear temporalmente la cuenta o la IP de origen tras múltiples intentos fallidos consecutivos.
+
+---
+[← Volver al Portafolio](./README.md)
